@@ -1,6 +1,6 @@
 # PL/0 Compiler Front End (Lexilyzer & Recursive-Descent Parser)
 
-Fork of the Rollins College CMS 395 Compilers group project ([`gebe678/Compilers`](https://github.com/gebe678/Compilers)), implementing a Python lexical analyzer (`Lexilyzer`) and recursive-descent syntax analyzer (`parser.py`) for Niklaus Wirth's PL/0 teaching language.
+Archive of our **Rollins College (Fall 2021, CMS 395 Compilers)** group project (forked from [`gebe678/Compilers`](https://github.com/gebe678/Compilers)), implementing a Python lexical analyzer (`Lexilyzer`) and recursive-descent syntax analyzer (`parser.py`) for Niklaus Wirth's PL/0 teaching language.
 
 ## Components
 
